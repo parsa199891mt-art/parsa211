@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <title>سایت تستی</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+      background: royalblue;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background: navy;
+    }
+    p {
+      font-size: 22px;
+      margin-top: 20px;
+      color: darkred;
+    }
+  </style>
+</head>
+<body>
+  <h1>👋 سلام ژنرال پارسا</h1>
+  <button onclick="showWord()">روی من بزن</button>
+  <p id="result"></p>
+
+  <script>
+    function showWord() {
+      document.getElementById("result").innerText = "شوخمول";
+    }
+  </script>
+</body>
+</html>
